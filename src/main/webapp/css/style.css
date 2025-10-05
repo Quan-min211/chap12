@@ -1,0 +1,32 @@
+/* Cải thiện font chữ và màu nền chung */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Màu nền xám nhạt */
+}
+
+/* Tạo kiểu dáng cho thanh điều hướng (navbar) */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+/* Tạo hiệu ứng "card" cho nội dung chính để trông gọn gàng hơn */
+.content-card {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    margin-top: 2rem;
+}
+
+/* Thêm hiệu ứng khi di chuột vào hàng của bảng */
+.table-hover tbody tr:hover {
+    background-color: #e9ecef;
+    cursor: pointer;
+}
+
+/* Căn giữa tiêu đề chính */
+h2.main-title {
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 2rem;
+}
